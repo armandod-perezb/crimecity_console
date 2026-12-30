@@ -1,13 +1,12 @@
 package crimecity_console;
+import crimecity_console.ConsoleUI;
+import crimecity.game.Game;
 
-/**
- * Hello world!
- *
- */
 public class App 
 {
     public static void main( String[] args )
     {
-        System.out.println( "Hello World!" );
+        ConsoleUI ui = new ConsoleUI(new Game());
+        ui.start();
     }
 }
