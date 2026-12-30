@@ -8,6 +8,13 @@
   <artifactId>crimecity_console</artifactId>
   <version>1.0-SNAPSHOT</version>
 
+  <repositories>
+    <repository>
+      <id>github</id>
+      <url>https://maven.pkg.github.com/armandod-perezb/crimecity_logic</url>
+    </repository>
+  </repositories>
+
   <name>crimecity_console</name>
   <!-- FIXME change it to the project's website -->
   <url>http://www.example.com</url>
@@ -17,7 +24,7 @@
     <maven.compiler.release>17</maven.compiler.release>
   </properties>
 
-  <dependencies>
+  <dependencies> 
     <dependency>
       <groupId>junit</groupId>
       <artifactId>junit</artifactId>
@@ -27,7 +34,7 @@
     <dependency>
       <groupId>crimecity</groupId>
       <artifactId>crimecity</artifactId>
-      <version>1.0-SNAPSHOT</version>
+      <version>1.0</version>
     </dependency>
   </dependencies>
 
