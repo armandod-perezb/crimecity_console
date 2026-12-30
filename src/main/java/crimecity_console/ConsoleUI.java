@@ -14,5 +14,21 @@ public class ConsoleUI {
         this.scanner = new Scanner(System.in);
     }
     
-    
+    // Main game loop: reads the player's commands until the game ends
+    public void start() {
+        System.out.println(game.getIntro());
+        while (game.getState() == GameState.RUNNING) {
+            System.out.print("> ");
+            // The input can be closed (Ctrl+Z or Ctrl+D): we quit the game
+            if (!scanner.hasNextLine()) {
+                game.quit();
+                break;
+            }
+            String input = scanner.nextLine();
+
+            String message = game.processTurn(input);
+            System.out.println(message);
+        }
+        scanner.close();
+    }
 }
